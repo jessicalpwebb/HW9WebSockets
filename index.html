@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WebSocket Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-bg">
+    <div class="chat-container">
+      <header class="chat-header">
+        <div class="chat-title-group">>
+          <div>
+            <h1 class="chat-title">WebSocket Chat</h1>
+            <p className="chat-subtitle">Local demo with usernames</p>
+          </div>
+        </div>
+        <div id="status" class="status status-disconnected">
+          Disconnected
+        </div>
+      </header>
+
+      <section class="chat-controls">
+        <div class="field-group">
+          <label for="username" class="field-label">Username</label>
+          <input
+            id="username"
+            type="text"
+            placeholder="Pick a display name"
+            class="field-input"
+          />
+        </div>
+        <button id="connectBtn" class="btn btn-primary">
+          Connect
+        </button>
+      </section>
+
+      <main id="messages" class="messages"></main>
+
+      <footer class="chat-footer">
+        <form id="messageForm" class="message-form">
+          <input
+            id="messageInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Type a message and press Enter…"
+            class="field-input"
+          />
+
+          <button type="submit" class="btn btn-send" disabled>
+            Send
+          </button>
+        </form>
+      </footer>
+    </div>
+  </div>
+
+  <script src="client_server.js"></script>
+</body>
+</html>
